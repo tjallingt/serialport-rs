@@ -41,7 +41,7 @@ use std::num::{IntErrorKind, ParseIntError};
 use std::str::FromStr;
 use std::time::Duration;
 
-#[cfg(any(feature = "async-io", feature = "tokio"))]
+#[cfg(feature = "async-io")]
 mod async_core;
 
 #[cfg(unix)]

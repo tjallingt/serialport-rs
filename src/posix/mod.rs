@@ -1,9 +1,9 @@
-#[cfg(any(feature = "async-io", feature = "tokio"))]
+#[cfg(feature = "async-io")]
 pub use asynchronous::*;
 pub use enumerate::*;
 pub use tty::*;
 
-#[cfg(any(feature = "async-io", feature = "tokio"))]
+#[cfg(feature = "async-io")]
 mod asynchronous;
 mod enumerate;
 mod error;
