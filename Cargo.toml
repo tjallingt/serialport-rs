@@ -75,3 +75,11 @@ hardware-tests = []
 # release (5.0) and remove this feature gate.
 usbportinfo-interface = []
 usbportinfo-location = []
+
+[[example]]
+name = "async_smol"
+required-features = ["async-io"]
+
+[[example]]
+name = "async_tokio"
+required-features = ["async-io"]
