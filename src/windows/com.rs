@@ -54,6 +54,8 @@ impl COMPort {
         Self::open_with_flags(builder, FILE_ATTRIBUTE_NORMAL)
     }
 
+    // only used with the async-io feature at the moment
+    #[allow(unused)]
     pub(crate) fn open_overlapped(builder: &SerialPortBuilder) -> Result<COMPort> {
         Self::open_with_flags(builder, FILE_ATTRIBUTE_NORMAL | FILE_FLAG_OVERLAPPED)
     }
